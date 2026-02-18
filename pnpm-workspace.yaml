@@ -1,0 +1,6 @@
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
+packages:
+  - "report-template-astro"
+  - "report-template-next"

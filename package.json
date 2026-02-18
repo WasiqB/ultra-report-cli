@@ -1,0 +1,22 @@
+{
+  "name": "ultra-report-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "biome lint",
+    "format": "biome format",
+    "lint:fix": "biome lint --write",
+    "format:fix": "biome format --write",
+    "build-report": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@biomejs/biome": "2.4.2",
+    "@types/node": "^25.2.3",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.29.3"
+}
