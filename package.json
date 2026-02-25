@@ -14,9 +14,9 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@biomejs/biome": "2.4.2",
-    "@types/node": "^25.2.3",
+    "@biomejs/biome": "2.4.4",
+    "@types/node": "^25.3.0",
     "typescript": "^5"
   },
-  "packageManager": "pnpm@10.29.3"
+  "packageManager": "pnpm@10.30.2"
 }

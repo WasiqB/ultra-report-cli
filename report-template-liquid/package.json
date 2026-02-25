@@ -1,0 +1,22 @@
+{
+  "name": "report-template-liquid",
+  "version": "1.0.0",
+  "description": "Static HTML report template using Liquid JS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.js --watch",
+    "build": "node scripts/build.js",
+    "serve": "npx serve dist"
+  },
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "fs-extra": "^11.3.0",
+    "glob": "^13.0.6",
+    "liquidjs": "^10.20.1",
+    "tailwindcss": "^4.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1"
+  }
+}

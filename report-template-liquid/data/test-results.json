@@ -1,0 +1,436 @@
+{
+  "report": {
+    "name": "Cucumber Test Report",
+    "description": "Comprehensive test reporting dashboard",
+    "project": "Custom project",
+    "release": "1.2.3",
+    "cycle": "B11221.34931",
+    "executionStartTime": "Nov 18th 2017, 05:31 PM EST",
+    "executionEndTime": "Nov 19th 2017, 05:56 PM EST"
+  },
+  "summary": {
+    "features": {
+      "total": 20,
+      "passed": 12,
+      "failed": 3,
+      "skipped": 1,
+      "pending": 3,
+      "undefined": 1,
+      "ambiguous": 3
+    },
+    "scenarios": {
+      "total": 28,
+      "passed": 13,
+      "failed": 3,
+      "skipped": 4,
+      "pending": 3,
+      "undefined": 2,
+      "ambiguous": 3
+    }
+  },
+  "features": [
+    {
+      "id": 1,
+      "name": "Happy flow V1",
+      "tags": ["@example", "@happy-flow", "@angular"],
+      "device": "Virtual Machine",
+      "os": "Windows 10",
+      "app": "S3",
+      "browser": "Edge 140",
+      "totalScenarios": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "undefined": 0,
+      "ambiguous": 0,
+      "totalDuration": "00:00:15.684",
+      "scenarios": [
+        {
+          "id": 1,
+          "name": "As a visitor I want to be greeted",
+          "tags": ["@visitor", "@greet"],
+          "description": "@example @happy-flow @angular @visitor @greet",
+          "duration": "00:00:03.251",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I visit the Angular homepage",
+              "duration": "00:00:02.089",
+              "status": "passed",
+              "attachments": [
+                {
+                  "type": "screenshot",
+                  "name": "homepage-loaded.png",
+                  "size": "245 KB"
+                }
+              ]
+            },
+            {
+              "keyword": "Given",
+              "text": "submit the name 'Julie'",
+              "duration": "00:00:01.089",
+              "status": "passed",
+              "attachments": [
+                {
+                  "type": "screenshot",
+                  "name": "form-filled.png",
+                  "size": "189 KB"
+                },
+                {
+                  "type": "log",
+                  "name": "form-submission.log",
+                  "size": "12 KB",
+                  "content": "Form submitted successfully\nValidation passed\nData sent to server"
+                }
+              ]
+            },
+            {
+              "keyword": "Then",
+              "text": "I am greeted as \"Hello Julie!\"",
+              "duration": "00:00:00.072",
+              "status": "passed",
+              "attachments": [
+                {
+                  "type": "screenshot",
+                  "name": "greeting-message.png",
+                  "size": "156 KB"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Validate todo list",
+          "tags": ["@todo", "@validate"],
+          "description": "@example @happy-flow @angular @todo @count @validate",
+          "duration": "00:00:01.656",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I visit the Angular homepage",
+              "duration": "00:00:00.761",
+              "status": "passed"
+            },
+            {
+              "keyword": "Given",
+              "text": "count 2 todo's",
+              "duration": "00:00:00.845",
+              "status": "passed",
+              "attachments": [
+                {
+                  "type": "screenshot",
+                  "name": "todo-list.png",
+                  "size": "198 KB"
+                },
+                {
+                  "type": "log",
+                  "name": "count-validation.log",
+                  "size": "8 KB",
+                  "content": "Found 2 todo items\nValidation passed"
+                }
+              ]
+            },
+            {
+              "keyword": "Then",
+              "text": "the last todo should hold \"build an AngularJS app\"",
+              "duration": "00:00:00.049",
+              "status": "passed"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Add a todo",
+          "tags": ["@add", "@create"],
+          "description": "@example @happy-flow @angular @add",
+          "duration": "00:00:10.778",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I visit the Angular homepage",
+              "duration": "00:00:00.458",
+              "status": "passed"
+            },
+            {
+              "keyword": "Given",
+              "text": "I add the todo \"write a protractor test\"",
+              "duration": "00:00:09.420",
+              "status": "passed",
+              "attachments": [
+                {
+                  "type": "video",
+                  "name": "add-todo.mp4",
+                  "size": "2.3 MB"
+                },
+                {
+                  "type": "screenshot",
+                  "name": "todo-added.png",
+                  "size": "210 KB"
+                }
+              ]
+            },
+            {
+              "keyword": "Then",
+              "text": "I should have 3 todo's",
+              "duration": "00:00:00.848",
+              "status": "passed"
+            },
+            {
+              "keyword": "And",
+              "text": "the last todo should hold \"write a protractor test\"",
+              "duration": "00:00:00.048",
+              "status": "passed",
+              "attachments": [
+                {
+                  "type": "log",
+                  "name": "assertion-log.log",
+                  "size": "5 KB",
+                  "content": "Total todos: 3\nLast todo verified\nAssertion passed"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Happy flow V2",
+      "tags": ["@example", "@happy-flow", "@angular", "@extended"],
+      "device": "Virtual Machine",
+      "os": "Windows 10",
+      "app": "S3",
+      "browser": "Firefox 133",
+      "totalScenarios": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "totalDuration": "00:00:14.523",
+      "scenarios": [
+        {
+          "id": 1,
+          "name": "User login flow",
+          "tags": ["@login"],
+          "description": "@example @happy-flow @angular @login",
+          "duration": "00:00:02.156",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I navigate to the login page",
+              "duration": "00:00:01.234",
+              "status": "passed"
+            },
+            {
+              "keyword": "When",
+              "text": "I enter valid credentials",
+              "duration": "00:00:00.567",
+              "status": "passed"
+            },
+            {
+              "keyword": "Then",
+              "text": "I should be redirected to dashboard",
+              "duration": "00:00:00.355",
+              "status": "passed"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Dashboard access",
+          "tags": ["@dashboard"],
+          "description": "@example @happy-flow @angular @dashboard",
+          "duration": "00:00:03.245",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I am logged in",
+              "duration": "00:00:00.890",
+              "status": "passed"
+            },
+            {
+              "keyword": "When",
+              "text": "I access the dashboard",
+              "duration": "00:00:01.567",
+              "status": "passed"
+            },
+            {
+              "keyword": "Then",
+              "text": "all widgets should load",
+              "duration": "00:00:00.788",
+              "status": "passed"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "User profile update",
+          "tags": ["@profile"],
+          "description": "@example @happy-flow @angular @profile",
+          "duration": "00:00:09.122",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I am on the profile page",
+              "duration": "00:00:01.456",
+              "status": "passed"
+            },
+            {
+              "keyword": "When",
+              "text": "I update my profile information",
+              "duration": "00:00:06.234",
+              "status": "passed"
+            },
+            {
+              "keyword": "Then",
+              "text": "changes should be saved successfully",
+              "duration": "00:00:01.432",
+              "status": "passed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Failure report V1",
+      "tags": ["@failure", "@v1", "@critical"],
+      "device": "Virtual Machine",
+      "os": "Ubuntu 22.04",
+      "app": "S8",
+      "browser": "Chrome 137",
+      "totalScenarios": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "totalDuration": "00:00:08.234",
+      "scenarios": [
+        {
+          "id": 1,
+          "name": "Authentication failure",
+          "tags": ["@auth", "@critical"],
+          "description": "@failure @auth @critical",
+          "duration": "00:00:08.234",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "I have invalid credentials",
+              "duration": "00:00:01.234",
+              "status": "passed"
+            },
+            {
+              "keyword": "When",
+              "text": "I attempt to login",
+              "duration": "00:00:03.567",
+              "status": "passed"
+            },
+            {
+              "keyword": "Then",
+              "text": "I should see an error message",
+              "duration": "00:00:03.433",
+              "status": "failed",
+              "attachments": [
+                {
+                  "type": "screenshot",
+                  "name": "error-comparison.png",
+                  "size": "312 KB"
+                },
+                {
+                  "type": "log",
+                  "name": "assertion-error.log",
+                  "size": "18 KB",
+                  "content": "Expected error message not found\nActual: Login timeout occurred\nExpected: Invalid credentials\nTest assertion failed at line 234"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Pending scenarios specified V1",
+      "tags": ["@pending", "@wip"],
+      "device": "Samsung S7",
+      "os": "Android 15",
+      "app": "S6",
+      "browser": "Chrome 129",
+      "totalScenarios": 1,
+      "passed": 0,
+      "pending": 1,
+      "totalDuration": "00:00:03.234",
+      "scenarios": [
+        {
+          "id": 1,
+          "name": "Work in progress feature",
+          "tags": ["@wip", "@todo"],
+          "description": "@pending @wip @todo",
+          "duration": "00:00:03.234",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "feature is under development",
+              "duration": "00:00:01.567",
+              "status": "pending"
+            },
+            {
+              "keyword": "When",
+              "text": "implementation continues",
+              "duration": "00:00:01.234",
+              "status": "pending"
+            },
+            {
+              "keyword": "Then",
+              "text": "feature will be complete",
+              "duration": "00:00:00.433",
+              "status": "pending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Skipped scenarios specified",
+      "tags": ["@skipped", "@maintenance"],
+      "device": "MacBook Pro",
+      "os": "MacOS 26",
+      "app": "S10",
+      "browser": "Chrome 141",
+      "totalScenarios": 3,
+      "passed": 0,
+      "skipped": 3,
+      "totalDuration": "00:00:00.000",
+      "scenarios": [
+        {
+          "id": 1,
+          "name": "Legacy browser support",
+          "tags": ["@legacy"],
+          "description": "@skipped @legacy",
+          "duration": "00:00:00.000",
+          "steps": [
+            {
+              "keyword": "Given",
+              "text": "legacy browser is used",
+              "duration": "00:00:00.000",
+              "status": "skipped"
+            },
+            {
+              "keyword": "When",
+              "text": "feature is tested",
+              "duration": "00:00:00.000",
+              "status": "skipped"
+            },
+            {
+              "keyword": "Then",
+              "text": "feature should work",
+              "duration": "00:00:00.000",
+              "status": "skipped"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
